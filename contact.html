@@ -1,0 +1,362 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact - MAC Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Major+Mono+Display&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Outfit', sans-serif;
+    background:#181818;
+    color:white;
+}
+
+.nav{
+    height:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    background:#f5f5f5;
+    color:#181818;
+}
+
+.nav .logo{
+    font-family:'Major Mono Display', monospace;
+    font-size:40px;
+    font-weight:bold;
+    text-decoration:none;
+    color:#181818;
+}
+
+.nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#181818;
+    font-size:18px;
+}
+
+.contact{
+    min-height:72vh;
+    position:relative;
+    overflow:hidden;
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.13) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.13) 30px
+    ),
+    #D2371D;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+    padding:70px 70px;
+}
+
+.shape{
+    position:absolute;
+    z-index:1;
+    opacity:0.45;
+}
+
+.star-top{
+    width:520px;
+    top:-170px;
+    left:420px;
+}
+
+.star-right{
+    width:530px;
+    right:-170px;
+    bottom:-130px;
+}
+
+.triangle-bottom{
+    width:420px;
+    left:330px;
+    bottom:-190px;
+}
+
+.contact-info{
+    position:relative;
+    z-index:2;
+    width:520px;
+    color:white;
+}
+
+.contact-info h1{
+    font-family:'Outfit', sans-serif;
+    font-size:66px;
+    line-height:0.95;
+    font-weight:600;
+    letter-spacing:2px;
+    margin-bottom:65px;
+}
+
+.info-block{
+    margin-bottom:42px;
+}
+
+.info-block h3{
+    font-size:24px;
+    font-weight:600;
+    letter-spacing:1.2px;
+    line-height:1;
+}
+
+.info-block p{
+    font-size:23px;
+    font-weight:300;
+    line-height:1.2;
+}
+
+.socials{
+    display:flex;
+    gap:25px;
+    margin-top:15px;
+    align-items:center;
+}
+
+.socials a{
+    display:inline-block;
+    text-decoration:none;
+}
+
+.socials img{
+    width:38px;
+    height:38px;
+    object-fit:contain;
+}
+
+.contact-form{
+    position:relative;
+    z-index:2;
+    width:690px;
+    min-height:560px;
+    background:#f5f5f5;
+    border-radius:25px;
+    padding:45px 35px 30px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    border:2px solid #D2371D;
+    border-radius:25px;
+    padding:13px 22px;
+    font-family:'Outfit', sans-serif;
+    font-size:18px;
+    outline:none;
+    color:#D2371D;
+    background:#f5f5f5;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+    color:#e78374;
+}
+
+.form-row{
+    display:flex;
+    gap:20px;
+    margin-top:18px;
+}
+
+.form-row input{
+    width:50%;
+}
+
+.contact-form textarea{
+    margin-top:20px;
+    height:325px;
+    resize:none;
+    border-radius:25px;
+}
+
+.send-btn{
+    display:block;
+    margin:22px 0 0 auto;
+    width:140px;
+    padding:8px 0;
+    border:none;
+    border-radius:25px;
+    background:#D2371D;
+    color:white;
+    font-family:'Outfit', sans-serif;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.footer{
+    height:26vh;
+    text-align:center;
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.089) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.089) 30px
+    ),
+    #181818;
+    overflow:hidden;
+    white-space:nowrap;
+    padding:10px 0;
+}
+
+.footer .logo{
+    font-family:'Major Mono Display';
+    margin-bottom:20px;
+    margin-top:40px;
+    font-size:40px;
+    color:#FCFBFB;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.footer a{
+    margin:0 10px;
+    text-decoration:none;
+    color:#FCFBFB;
+    font-size:18px;
+    font-weight:lighter;
+}
+
+@media(max-width:1000px){
+    .contact{
+        flex-direction:column;
+        padding:60px 30px;
+        gap:45px;
+        text-align:center;
+    }
+
+    .contact-info{
+        width:100%;
+    }
+
+    .contact-info h1{
+        font-size:50px;
+        margin-bottom:45px;
+    }
+
+    .contact-form{
+        width:100%;
+        max-width:690px;
+    }
+
+    .form-row{
+        flex-direction:column;
+    }
+
+    .form-row input{
+        width:100%;
+    }
+
+    .socials{
+        justify-content:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav">
+    <a href="index.html" class="logo">mAc</a>
+    <div>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</div>
+
+<div class="contact">
+    <img src="Star 1.png" class="shape star-top">
+    <img src="Star 1.png" class="shape star-right">
+    <img src="Polygon 2.png" class="shape triangle-bottom">
+
+    <div class="contact-info">
+        <h1>LET’S<br>GET —<br>STARTED!</h1>
+
+        <div class="info-block">
+            <h3>E-mail:</h3>
+            <p>markdanielontar@gmail.com</p>
+        </div>
+
+        <div class="info-block">
+            <h3>Phone:</h3>
+            <p>+63 993 060 9037</p>
+        </div>
+
+        <div class="info-block">
+            <h3>Social Media:</h3>
+            <p>Mark Daniel Ontar</p>
+        </div>
+
+        <div class="socials">
+            <a href="#">
+                <img src="Facebook Icon.png" alt="Facebook">
+            </a>
+
+            <a href="#">
+                <img src="Instagram Icon.png" alt="Instagram">
+            </a>
+
+            <a href="#">
+                <img src="Tiktok Icon.png" alt="TikTok">
+            </a>
+        </div>
+    </div>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Name">
+
+        <div class="form-row">
+            <input type="email" placeholder="E-mail">
+            <input type="text" placeholder="Phone#">
+        </div>
+
+        <textarea placeholder="Message"></textarea>
+
+        <button type="submit" class="send-btn">Send</button>
+    </form>
+</div>
+
+<div class="footer">
+    <a href="index.html" class="logo">mAc</a>
+
+    <div>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <p style="margin-top:24px; font-weight:lighter; font-size:16px;">© 2026 Mark Ontar</p>
+</div>
+
+</body>
+</html>

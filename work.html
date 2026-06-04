@@ -1,0 +1,559 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Work - MAC Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Major+Mono+Display&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Outfit', sans-serif;
+    background:#EEE7E2;
+    color:#181818;
+}
+
+.nav{
+    height:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    background:#f5f5f5;
+    color:#181818;
+}
+
+.nav .logo{
+    font-family:'Major Mono Display', monospace;
+    font-size:40px;
+    font-weight:bold;
+    text-decoration:none;
+    color:#181818;
+}
+
+.nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#181818;
+    font-size:18px;
+}
+
+.grid-cream{
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(0, 0, 0, 0.08) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(0, 0, 0, 0.08) 30px
+    ),
+    #EEE7E2;
+}
+
+.grid-green{
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.12) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.12) 30px
+    ),
+    #16886d;
+}
+
+.grid-orange{
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.16) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.16) 30px
+    ),
+    #F5812D;
+}
+
+.grid-red{
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.13) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.13) 30px
+    ),
+    #D2371D;
+}
+
+.work-intro{
+    height:33vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.work-intro h1{
+    font-family:'Major Mono Display', monospace;
+    font-size:75px;
+    letter-spacing:-3px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.work-intro h1 .o{
+    color:#16886d;
+}
+
+.work-intro h1 .r{
+    color:#F5812D;
+}
+
+.work-intro h1 .k{
+    color:#D2371D;
+}
+
+.work-intro p{
+    max-width:650px;
+    font-size:18px;
+    line-height:1.35;
+}
+
+.category-title{
+    height:13vh;
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    overflow:hidden;
+}
+
+.category-title h2{
+    font-family:'Major Mono Display', monospace;
+    font-size:90px;
+    font-weight:lighter;
+    line-height:0.8;
+}
+
+.photography-title h2{
+    color:#16886d;
+    font-weight:bolder;
+}
+
+.graphics-title h2{
+    color:#F5812D;
+    font-weight:bolder;
+}
+
+.model-title h2{
+    color:#D2371D;
+    font-weight:bolder;
+}
+
+.slider-section{
+    height:48vh;
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.slider-wrap{
+    position:relative;
+    width:850px;
+    height:230px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.main-work{
+    position:relative;
+    z-index:5;
+    width:500px;
+    height:220px;
+    object-fit:cover;
+    border-radius:8px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+}
+
+.side-img{
+    position:absolute;
+    width:210px;
+    height:170px;
+    object-fit:cover;
+    border-radius:8px;
+    filter:blur(2px);
+    z-index:2;
+}
+
+.left-1{
+    left:90px;
+}
+
+.left-2{
+    left:0;
+    width:180px;
+    opacity:0.45;
+}
+
+.right-1{
+    right:90px;
+}
+
+.right-2{
+    right:0;
+    width:180px;
+    opacity:0.45;
+}
+
+.arrows{
+    margin-top:18px;
+    display:flex;
+    gap:180px;
+}
+
+.arrow-btn{
+    width:75px;
+    height:32px;
+    border:2px solid white;
+    border-radius:30px;
+    color:white;
+    text-decoration:none;
+    font-size:30px;
+    line-height:24px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+}
+
+.cta{
+    height:30vh;
+    padding:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.12) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.12) 30px
+    ),
+    #16886d;
+}
+
+.shape{
+    position:absolute;
+    z-index:1;
+    opacity:0.45;
+}
+
+.triangle{
+    left:120px;
+    bottom:0px;
+    width:400px;
+}
+
+.star{
+    right:170px;
+    top:0px;
+    width:420px;
+}
+
+.cta h2,
+.cta-btn{
+    position:relative;
+    z-index:2;
+}
+
+.cta h2{
+    font-family:'Major Mono Display';
+    font-size:55px;
+    letter-spacing:7px;
+    margin-left:60px;
+    color:#FCFBFB;
+}
+
+.cta-btn{
+    margin-right:60px;
+    display:inline-block;
+    padding:10px 30px;
+    border:2px solid white;
+    border-radius:50px;
+    color:white;
+    text-decoration:none;
+    font-size:30px;
+    font-weight:500;
+    background:transparent;
+}
+
+.cta-btn:hover{
+    background:white;
+    color:#16886d;
+}
+
+.footer{
+    height:26vh;
+    text-align:center;
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(0, 0, 0, 0.08) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(0, 0, 0, 0.08) 30px
+    ),
+    #EEE7E2;
+    color:#181818;
+    overflow:hidden;
+    white-space:nowrap;
+    padding:10px 0;
+}
+
+.footer .logo{
+    font-family:'Major Mono Display';
+    margin-bottom:20px;
+    margin-top:40px;
+    font-size:40px;
+    color:#181818;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.footer a{
+    margin:0 10px;
+    text-decoration:none;
+    color:#181818;
+    font-size:18px;
+    font-weight:lighter;
+}
+
+.footer p{
+    color:#181818;
+}
+
+@media(max-width:900px){
+    .nav{
+        padding:18px 25px;
+    }
+
+    .nav .logo{
+        font-size:32px;
+    }
+
+    .nav a{
+        font-size:14px;
+        margin-left:14px;
+    }
+
+    .work-intro h1{
+        font-size:55px;
+    }
+
+    .category-title h2{
+        font-size:55px;
+    }
+
+    .slider-wrap{
+        width:100%;
+    }
+
+    .main-work{
+        width:320px;
+        height:180px;
+    }
+
+    .side-img{
+        width:150px;
+        height:130px;
+    }
+
+    .left-1{
+        left:30px;
+    }
+
+    .left-2{
+        left:-30px;
+    }
+
+    .right-1{
+        right:30px;
+    }
+
+    .right-2{
+        right:-30px;
+    }
+
+    .cta{
+        height:auto;
+        flex-direction:column;
+        gap:30px;
+        text-align:center;
+    }
+
+    .cta h2{
+        margin-left:0;
+        font-size:38px;
+    }
+
+    .cta-btn{
+        margin-right:0;
+        font-size:22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav">
+    <a href="index.html" class="logo">mAc</a>
+    <div>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</div>
+
+<div class="work-intro grid-cream">
+    <h1>w<span class="o">o</span><span class="r">R</span><span class="k">k</span></h1>
+
+    <p>
+        Vivamus pulvinar placerat posuere. Proin sapien ante, pharetra ac arcu vulputate,
+        vestibulum ultrices ex. Nam rhoncus dolor quis elit sollicitudin, sed mollis erat laoreet.
+        Nullam a augue lacinia, mattis magna vel, posuere velit.
+    </p>
+</div>
+
+<div class="category-title photography-title grid-cream">
+    <h2>photogrAphy</h2>
+</div>
+
+<div class="slider-section grid-green">
+    <div class="slider-wrap">
+        <img src="Photography Left 2.jpg" class="side-img left-2">
+        <img src="Photography Left 1.jpg" class="side-img left-1">
+
+        <img src="Photography Main.jpg" class="main-work">
+
+        <img src="Photography Right 2.jpg" class="side-img right-2">
+        <img src="Photography Right 1.jpg" class="side-img right-1">
+    </div>
+
+    <div class="arrows">
+        <a href="#" class="arrow-btn">←</a>
+        <a href="#" class="arrow-btn">→</a>
+    </div>
+</div>
+
+<div class="category-title graphics-title grid-cream">
+    <h2>grAphics</h2>
+</div>
+
+<div class="slider-section grid-orange">
+    <div class="slider-wrap">
+        <img src="Graphics Left 2.png" class="side-img left-2">
+        <img src="Graphics Left 1.png" class="side-img left-1">
+
+        <img src="Graphics Main.png" class="main-work">
+
+        <img src="Graphics Right 2.png" class="side-img right-2">
+        <img src="Graphics Right 1.png" class="side-img right-1">
+    </div>
+
+    <div class="arrows">
+        <a href="#" class="arrow-btn">←</a>
+        <a href="#" class="arrow-btn">→</a>
+    </div>
+</div>
+
+<div class="category-title model-title grid-cream">
+    <h2>3d model</h2>
+</div>
+
+<div class="slider-section grid-red">
+    <div class="slider-wrap">
+        <img src="3D Left 2.jpg" class="side-img left-2">
+        <img src="3D Left 1.jpg" class="side-img left-1">
+
+        <img src="3D Main.jpg" class="main-work">
+
+        <img src="3D Right 2.jpg" class="side-img right-2">
+        <img src="3D Right 1.jpg" class="side-img right-1">
+    </div>
+
+    <div class="arrows">
+        <a href="#" class="arrow-btn">←</a>
+        <a href="#" class="arrow-btn">→</a>
+    </div>
+</div>
+
+<div class="cta">
+    <img src="Polygon 2.png" class="shape triangle">
+    <img src="Star 1.png" class="shape star">
+
+    <h2>interested in <br>joining forces</h2>
+
+    <a href="contact.html" class="cta-btn">Contact Me</a>
+</div>
+
+<div class="footer">
+    <a href="index.html" class="logo">mAc</a>
+
+    <div>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <p style="margin-top:24px; font-weight:lighter; font-size:16px;">© 2026 Mark Ontar</p>
+</div>
+
+</body>
+</html>

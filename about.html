@@ -1,0 +1,454 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About - MAC Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Major+Mono+Display&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Outfit', sans-serif;
+    background:#EEE7E2;
+    color:white;
+}
+
+.nav{
+    height:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    background:#f5f5f5;
+    color:#181818;
+}
+
+.nav .logo{
+    font-family:'Major Mono Display', monospace;
+    font-size:40px;
+    font-weight:bold;
+    text-decoration:none;
+    color:#181818;
+}
+
+.nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#181818;
+    font-size:18px;
+}
+
+.about-hero{
+    height:83vh;
+    position:relative;
+    overflow:hidden;
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.14) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.14) 30px
+    ),
+    #187C62;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+    padding:60px 40px 0;
+}
+
+.bg-icon{
+    position:absolute;
+    width:80px;
+    opacity:0.6;
+    z-index:1;
+}
+
+.heart1{ left:100px; top:70px; }
+.heart2{ right:430px; top:135px; transform:rotate(35deg); }
+
+.camera1{ left:210px; top:210px; }
+.camera2{ right:140px; bottom:45px; }
+
+.bulb1{ left:50px; bottom:260px; }
+.bulb2{ right:120px; top:430px; }
+
+.energy1{ left:80px; bottom:45px; }
+.energy2{ right:380px; bottom:140px; transform:rotate(35deg); }
+
+.star1{ left:550px; top:80px; }
+.star2{ right:150px; top:80px; transform:rotate(35deg); }
+
+.pen1{ left:720px; top:250px; }
+.calendar1{ right:25px; top:250px; }
+
+.image1{ left:690px; bottom:70px; }
+.crown1{ right:570px; bottom:40px; }
+.chat1{ right:710px; top:80px; }
+
+.about-photo{
+    position:relative;
+    z-index:3;
+    align-self:flex-end;
+}
+
+.about-photo img{
+    width:720px;
+    display:block;
+}
+
+.about-text{
+    position:relative;
+    z-index:3;
+    width:720px;
+    color:#FCFBFB;
+}
+
+.about-text h1{
+    font-family:'Major Mono Display', monospace;
+    font-size:55px;
+    letter-spacing:0px;
+    line-height:1.08;
+    margin-bottom:35px;
+}
+
+.about-text p{
+    max-width:560px;
+    font-size:26px;
+    line-height:1.35;
+    font-weight:300;
+    margin-bottom:35px;
+}
+
+.view-btn{
+    display:inline-block;
+    padding:7px 22px;
+    border:2px solid white;
+    border-radius:50px;
+    color:white;
+    text-decoration:none;
+    font-size:25px;
+    font-weight:bold;
+    letter-spacing:1px;
+    background:transparent;
+}
+
+.view-btn:hover{
+    background:white;
+    color:#16886d;
+}
+
+.software{
+    height:35vh;
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(0, 0, 0, 0.11) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(0, 0, 0, 0.11) 30px
+    ),
+    #EEE7E2;
+
+    color:#181818;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:55px;
+    padding:40px;
+}
+
+.software h2{
+    font-family:'Major Mono Display', monospace;
+    color:#16886d;
+    font-size:55px;
+    letter-spacing:4px;
+    font-weight:900;
+}
+
+.logo-row{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.logo-row img{
+    height:130px;
+    width:auto;
+    object-fit:contain;
+}
+
+.cta{
+    height:30vh;
+    padding:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.178) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.178) 30px
+    ),
+    #F5812D;
+}
+
+.shape{
+    position:absolute;
+    z-index:1;
+    opacity:0.45;
+}
+
+.triangle{
+    left:200px;
+    bottom:0px;
+    width:400px;
+}
+
+.star{
+    right:170px;
+    top:0px;
+    width:420px;
+}
+
+.cta h2,
+.cta-btn{
+    position:relative;
+    z-index:2;
+}
+
+.cta h2{
+    font-family:'Major Mono Display';
+    font-size:55px;
+    letter-spacing:7px;
+    margin-left:60px;
+    color:#FCFBFB;
+}
+
+.cta-btn{
+    margin-right:60px;
+    display:inline-block;
+    padding:10px 30px;
+    border:2px solid white;
+    border-radius:50px;
+    color:white;
+    text-decoration:none;
+    font-size:30px;
+    font-weight:500;
+    background:transparent;
+}
+
+.cta-btn:hover{
+    background:white;
+    color:#F5812D;
+}
+
+.footer{
+    height:26vh;
+    text-align:center;
+    background:
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.089) 30px
+    ),
+    repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 29px,
+        rgba(255, 255, 255, 0.089) 30px
+    ),
+    #16886d;
+    overflow:hidden;
+    white-space:nowrap;
+    padding:10px 0;
+}
+
+.footer .logo{
+    font-family:'Major Mono Display';
+    margin-bottom:20px;
+    margin-top:40px;
+    font-size:40px;
+    color:#FCFBFB;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.footer a{
+    margin:0 10px;
+    text-decoration:none;
+    color:#FCFBFB;
+    font-size:18px;
+    font-weight:lighter;
+}
+
+@media(max-width:1000px){
+    .about-hero{
+        height:auto;
+        flex-direction:column;
+        gap:25px;
+        padding:60px 30px 0;
+        text-align:center;
+    }
+
+    .about-photo img{
+        width:360px;
+    }
+
+    .about-text{
+        width:100%;
+    }
+
+    .about-text h1{
+        font-size:38px;
+    }
+
+    .about-text p{
+        font-size:20px;
+        margin:auto auto 25px;
+    }
+
+    .software{
+        height:auto;
+        flex-direction:column;
+        gap:25px;
+    }
+
+    .logo-row{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .cta{
+        height:auto;
+        flex-direction:column;
+        gap:30px;
+        text-align:center;
+    }
+
+    .cta h2{
+        margin-left:0;
+        font-size:40px;
+    }
+
+    .cta-btn{
+        margin-right:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav">
+    <a href="index.html" class="logo">mAc</a>
+    <div>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</div>
+
+<div class="about-hero">
+    <img src="Heart.png" class="bg-icon heart1">
+    <img src="Heart.png" class="bg-icon heart2">
+
+    <img src="Cam.png" class="bg-icon camera1">
+    <img src="Cam.png" class="bg-icon camera2">
+
+    <img src="Bulb.png" class="bg-icon bulb1">
+    <img src="Bulb.png" class="bg-icon bulb2">
+
+    <img src="Energy.png" class="bg-icon energy1">
+    <img src="Energy.png" class="bg-icon energy2">
+
+    <img src="Star.png" class="bg-icon star1">
+    <img src="Star.png" class="bg-icon star2">
+
+    <img src="Pen.png" class="bg-icon pen1">
+    <img src="Calendar.png" class="bg-icon calendar1">
+    <img src="Image.png" class="bg-icon image1">
+    <img src="Crown.png" class="bg-icon crown1">
+    <img src="Chat.png" class="bg-icon chat1">
+
+    <div class="about-photo">
+        <img src="Mac Photo.png">
+    </div>
+
+    <div class="about-text">
+        <h1>henlo,<br>i’m mArk ontAr</h1>
+
+        <p>
+            I am a visual storyteller shaped by composition,
+            emotion, and intention. My work explores cinematic
+            stillness and quiet depth, turning ordinary moments
+            into frames that feel purposeful and alive.
+        </p>
+
+        <a href="work.html" class="view-btn">View Works</a>
+    </div>
+</div>
+
+<div class="software">
+    <h2>software:</h2>
+
+    <div class="logo-row">
+        <img src="Photoshop Logo.png">
+        <img src="Lightroom Logo.png">
+        <img src="Premiere Logo.png">
+        <img src="Godot Logo.png">
+        <img src="Canva Logo.png">
+        <img src="Figma Logo.png">
+    </div>
+</div>
+
+<div class="cta">
+    <img src="Polygon 2.png" class="shape triangle">
+    <img src="Star 1.png" class="shape star">
+
+    <h2>interested in <br>joining forces</h2>
+
+    <a href="contact.html" class="cta-btn">Contact Me</a>
+</div>
+
+<div class="footer">
+    <a href="index.html" class="logo">mAc</a>
+    <div>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <p style="margin-top:24px; font-weight:lighter; font-size:16px;">© 2026 Mark Ontar</p>
+</div>
+
+</body>
+</html>
